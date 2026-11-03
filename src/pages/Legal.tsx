@@ -81,7 +81,7 @@ export function PrivacyPolicy() {
       <main className="flex-1 pt-32 pb-20 px-6">
         <div className="max-w-3xl mx-auto card bg-white p-8 md:p-12 shadow-md">
           <h1 className="text-4xl font-serif font-bold text-primary mb-2">Privacy Policy</h1>
-          <p className="text-sm text-primary opacity-80 mb-8 pb-4 border-b border-border">Last Updated: September 23, 2026</p>
+          <p className="text-sm text-primary opacity-80 mb-8 pb-4 border-b border-border">Last Updated: November 3, 2026</p>
           
           <div className="prose prose-slate max-w-none text-primary opacity-80 space-y-6">
             <p className="lead text-lg opacity-90">
@@ -196,7 +196,7 @@ export function Disclaimer() {
       <main className="flex-1 pt-32 pb-20 px-6">
         <div className="max-w-3xl mx-auto card bg-white p-8 md:p-12 shadow-md">
           <h1 className="text-4xl font-serif font-bold text-primary mb-2">Financial Disclaimer</h1>
-          <p className="text-sm text-primary opacity-80 mb-8 pb-4 border-b border-border">Last Updated: September 23, 2026</p>
+          <p className="text-sm text-primary opacity-80 mb-8 pb-4 border-b border-border">Last Updated: November 3, 2026</p>
 
           <div className="prose prose-slate max-w-none text-primary opacity-80 space-y-6">
             <p className="lead text-lg opacity-90">
@@ -233,7 +233,7 @@ export function TermsOfService() {
       <main className="flex-1 pt-32 pb-20 px-6">
         <div className="max-w-3xl mx-auto card bg-white p-8 md:p-12 shadow-md">
           <h1 className="text-4xl font-serif font-bold text-primary mb-2">Terms of Service</h1>
-          <p className="text-sm text-primary opacity-80 mb-8 pb-4 border-b border-border">Last Updated: September 23, 2026</p>
+          <p className="text-sm text-primary opacity-80 mb-8 pb-4 border-b border-border">Last Updated: November 3, 2026</p>
 
           <div className="prose prose-slate max-w-none text-primary opacity-80 space-y-6">
             <p className="lead text-lg opacity-90">

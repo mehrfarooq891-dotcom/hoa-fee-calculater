@@ -475,8 +475,7 @@ export default function CityTemplate() {
               to cover a known upcoming special assessment, for example.
             </p>
             <p className="text-primary/70 leading-relaxed">
-              And you hold the ultimate leverage before you buy: choosing between communities. Two similar homes in
-              {displayCity} can carry wildly different dues, so comparing communities is where the real savings happen. If a
+              And you hold the ultimate leverage before you buy: choosing between communities. Two similar homes in {displayCity} can carry wildly different dues, so comparing communities is where the real savings happen. If a
               listing's dues feel high, ask the listing agent for the budget breakdown before assuming the worst — a higher
               fee that includes water, trash, and a healthy reserve contribution is often a better deal than a low fee that
               hides deferred maintenance.
@@ -489,8 +488,7 @@ export default function CityTemplate() {
               Do HOA Fees Go Up Every Year?
             </h2>
             <p className="text-primary/70 leading-relaxed mb-4">
-              Not every year, and not by law — but over a long enough timeline, yes, dues trend upward in most
-              {displayCity} communities. The drivers are unglamorous: insurance premiums renew higher, landscaping and pool
+              Not every year, and not by law — but over a long enough timeline, yes, dues trend upward in most {displayCity} communities. The drivers are unglamorous: insurance premiums renew higher, landscaping and pool
               contracts reprice, utilities cost more, and reserve contributions grow as buildings age. Boards typically
               revisit the budget annually, and in a normal year many communities land on a modest increase that roughly
               tracks inflation.
@@ -498,8 +496,7 @@ export default function CityTemplate() {
             <p className="text-primary/70 leading-relaxed">
               The painful jumps come from specific events: a master insurance policy that doubles at renewal, a reserve
               study that reveals years of underfunding, or deferred maintenance that can no longer wait. Some states cap how
-              much a board can raise regular assessments without a homeowner vote, which is worth checking under
-              {displayState} law. Before buying, ask for the last three to five years of dues history — the pattern tells
+              much a board can raise regular assessments without a homeowner vote, which is worth checking under {displayState} law. Before buying, ask for the last three to five years of dues history — the pattern tells
               you far more than any single number.
             </p>
           </section>
@@ -517,8 +514,7 @@ export default function CityTemplate() {
             </p>
             <p className="text-primary/70 leading-relaxed">
               In many states, HOAs also have the power to foreclose on that lien, and the exact rules — notice periods,
-              redemption rights, and whether the lien has priority over your mortgage — vary by state, so {displayState}
-              statutes are the source of truth here. One critical warning: never withhold dues because you are angry at the
+              redemption rights, and whether the lien has priority over your mortgage — vary by state, so {displayState} statutes are the source of truth here. One critical warning: never withhold dues because you are angry at the
               board. Courts treat dues as an independent obligation; pay first, then dispute the issue through the board's
               process or legal channels.
             </p>
@@ -532,8 +528,7 @@ export default function CityTemplate() {
             <p className="text-primary/70 leading-relaxed mb-6">
               Homeowners associations in {displayCity} operate under {displayState} law, and those statutes set the ground
               rules for everything from how boards meet to how dues are collected. Because statutes are amended regularly
-              and interpretations vary, treat the following as general guidance only — for anything binding, check current
-              {displayState} statutes or consult a local attorney.
+              and interpretations vary, treat the following as general guidance only — for anything binding, check current {displayState} statutes or consult a local attorney.
             </p>
             <ul className="space-y-4 mb-6">
               <li className="flex gap-3">

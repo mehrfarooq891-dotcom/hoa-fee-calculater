@@ -544,7 +544,7 @@ export default function StateTemplate() {
               Thinking about buying in {displayName}? Here's what you need to know about local HOA laws, average costs, and how to avoid overpaying.
             </p>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-primary opacity-80 uppercase font-bold tracking-wider mt-4">
-              <span>Updated: September 2026</span>
+              <span>Updated: October 2026</span>
               <span>•</span>
               <span className="text-accent normal-case font-bold">Compiled by HOAFeeCalculator.com</span>
             </div>
@@ -859,7 +859,7 @@ export default function StateTemplate() {
             </span>
           </Link>
           <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
-            <p className="text-sm font-sans">© 2026 All Rights Reserved. Data for {displayName} updated September 2026.</p>
+            <p className="text-sm font-sans">© 2026 All Rights Reserved. Data for {displayName} updated October 2026.</p>
             <SocialIcons />
           </div>
         </div>

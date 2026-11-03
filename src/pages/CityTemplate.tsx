@@ -235,7 +235,7 @@ export default function CityTemplate() {
     },
     {
       q: `Do HOA fees in ${displayCity} include property taxes and homeowners insurance?`,
-      a: `No. This is one of the most common points of confusion for ${displayCity} buyers, so let's be precise. Your HOA dues cover shared community costs: common-area maintenance, amenities, the association's master insurance policy, and reserve contributions. They do not include your county property taxes, which are billed separately, and they do not replace your personal homeowners insurance (an HO-6 policy for condos or an HO-3 policy for houses). In condos, the master policy usually covers the building shell and common areas, while you insure everything from the walls in — plus liability. When you budget for a ${displayCity} home, line up all four costs: mortgage, property taxes, your own insurance, and HOA dues.`
+      a: `No. This is one of the most common points of confusion for ${displayCity} buyers, so let's be precise. Your HOA dues cover shared community costs: common-area maintenance, amenities, the association's master insurance policy, and reserve contributions. They do not include your county property taxes, which are billed separately, and they do not replace your personal homeowners insurance (an HO-6 policy for condos or an HO-3 policy for houses). In condos, the master policy usually covers the building shell and common areas, while you insure everything from the walls in — plus liability. When you budget for a home in ${displayCity}, line up all four costs: mortgage, property taxes, your own insurance, and HOA dues.`
     },
     {
       q: `Should I buy a home with an HOA in ${displayCity}?`,

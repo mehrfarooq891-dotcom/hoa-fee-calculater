@@ -161,7 +161,7 @@ export default function Home() {
                 </p>
                 
                 <div className="text-xs text-primary/60 mb-8 border-l-2 border-accent pl-3">
-                  Prepared by HOAFeeCalculator.com | Last updated: September 22, 2026
+                  Prepared by HOAFeeCalculator.com | Last updated: October 29, 2026
                 </div>
               
               <div className="grid grid-cols-2 gap-4">

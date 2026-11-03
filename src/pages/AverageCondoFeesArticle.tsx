@@ -263,7 +263,7 @@ export default function AverageCondoFeesArticle() {
       </h2>
 
       <p className="mb-4">
-        To see how building archetype, regional location, and reserve health interact in real life, examine these three actual market scenarios:
+        To see how building archetype, regional location, and reserve health interact in real life, examine these three typical market scenarios:
       </p>
 
       <div className="space-y-6 my-6">

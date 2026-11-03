@@ -168,10 +168,10 @@ export function PrivacyPolicy() {
             <p>
               For privacy-related inquiries, data requests, or questions regarding this policy, contact HOAFeeCalculator.com directly by email at{' '}
               <a 
-                href="mailto:sarahmitchelltx18@gmail.com" 
+                href="mailto:contact@hoafeecalculator.com" 
                 className="text-accent underline font-semibold hover:text-accent/80"
               >
-                sarahmitchelltx18@gmail.com
+                contact@hoafeecalculator.com
               </a>.
             </p>
           </div>

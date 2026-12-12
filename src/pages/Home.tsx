@@ -333,6 +333,34 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Gobig 12 Dec 2026: dues budget formula */}
+        <section className="py-12 px-6 bg-white">
+          <div className="max-w-4xl mx-auto card bg-bg-light border border-border/60 p-8 md:p-10 rounded-2xl shadow-sm">
+            <h2 className="text-2xl md:text-3xl font-serif font-bold text-primary mb-4">
+              How Are HOA Fees Calculated? The Budget Formula
+            </h2>
+            <div className="space-y-4 text-primary/80 text-base md:text-lg leading-relaxed font-sans">
+              <p>
+                An HOA does not pick dues from a price list. The board builds an annual budget — operating costs such as landscaping, insurance, utilities and management, plus a reserve contribution for future big repairs — then divides that budget among the homes that must pay it.
+              </p>
+              <p className="font-bold text-primary">
+                Monthly dues per home = (Annual operating budget + Annual reserve contribution − Other association income) ÷ Number of homes ÷ 12
+              </p>
+              <h3 className="text-xl font-serif font-bold text-primary">Worked example (illustrative numbers only)</h3>
+              <ul className="list-disc pl-6 space-y-2">
+                <li>Annual operating budget: $96,000</li>
+                <li>Annual reserve contribution: $24,000</li>
+                <li>Other income (for example, amenity or rental income): $6,000</li>
+                <li>Homes in the association: 50</li>
+                <li>Calculation: ($96,000 + $24,000 − $6,000) ÷ 50 ÷ 12 = <strong>$190 per home per month</strong></li>
+              </ul>
+              <p>
+                That is why two similar homes can carry very different dues: fewer homes sharing the same pool, gate, elevator or master insurance policy means a higher fee each. Some associations also allocate by square footage or by a percentage schedule in the declaration instead of equally — check the governing documents for your community. Once you know a property's actual dues, run them through the calculator above to see the lifetime cost, and compare the fee with the state medians below.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* STATE DATA TABLE */}
         <section className="py-20 px-6 bg-bg-light">
           <div className="max-w-4xl mx-auto">

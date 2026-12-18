@@ -37,3 +37,12 @@ This project is built with React and Vite, optimized for high performance and SE
 
 ---
 *Built for high-ranking performance and financial clarity.*
+
+## Official Links
+
+- [HOA Fee Calculator Official Website](https://hoafeecalculator.com)
+- [HOA Fee Calculator on Blogger](https://hoafeecalculator.blogspot.com)
+- [HOA Fee Calculator on Wix](https://contact518793.wixsite.com/hoa-fee-calculator)
+
+
+

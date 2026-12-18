@@ -40,7 +40,7 @@ function computeOutputs(inputs: CalculatorInputs): CalculatorOutputs {
   }
 
   const avgMonthly = totalAtOwnership / (yearsOfOwnership * 12);
-  const ratio = (monthlyHOA * 12 / annualIncome) * 100;
+  const ratio = annualIncome > 0 ? (monthlyHOA * 12 / annualIncome) * 100 : 0;
 
   let score: 'A' | 'B' | 'C' | 'D' = 'A';
   if (ratio > 25) score = 'D';
@@ -163,7 +163,7 @@ export default function Calculator() {
     }
 
     const avgMonthly = totalAtOwnership / (yearsOfOwnership * 12);
-    const ratio = (monthlyHOA * 12 / annualIncome) * 100;
+    const ratio = annualIncome > 0 ? (monthlyHOA * 12 / annualIncome) * 100 : 0;
 
     let score: 'A' | 'B' | 'C' | 'D' = 'A';
     if (ratio > 25) score = 'D';
@@ -249,10 +249,10 @@ export default function Calculator() {
             <div className="relative">
               <span className="absolute left-4 top-1/2 -translate-y-1/2 text-primary opacity-40">$</span>
               <input 
-                type="number"
+                type="number" min="0"
                 value={inputs.propertyValue || ""}
                 placeholder="$400,000"
-                onChange={(e) => setInputs({...inputs, propertyValue: parseInt(e.target.value) || 0})}
+                onChange={(e) => setInputs({...inputs, propertyValue: Math.max(0, parseInt(e.target.value) || 0)})}
                 className="input-field border-[#374151] pl-8"
               />
             </div>
@@ -263,10 +263,10 @@ export default function Calculator() {
             <div className="relative">
               <span className="absolute left-4 top-1/2 -translate-y-1/2 text-primary opacity-40">$</span>
               <input 
-                type="number"
+                type="number" min="0"
                 value={inputs.monthlyHOA || ""}
                 placeholder="$250"
-                onChange={(e) => setInputs({...inputs, monthlyHOA: parseInt(e.target.value) || 0})}
+                onChange={(e) => setInputs({...inputs, monthlyHOA: Math.max(0, parseInt(e.target.value) || 0)})}
                 className="input-field border-[#374151] pl-8"
               />
             </div>
@@ -276,11 +276,11 @@ export default function Calculator() {
             <div className="input-group">
               <label className="input-label">Annual Increase (%)</label>
               <input 
-                type="number"
+                type="number" min="0"
                 step="0.5"
                 value={inputs.annualIncrease || ""}
                 placeholder="3%"
-                onChange={(e) => setInputs({...inputs, annualIncrease: parseFloat(e.target.value) || 0})}
+                onChange={(e) => setInputs({...inputs, annualIncrease: Math.max(0, parseFloat(e.target.value) || 0)})}
                 className="input-field border-[#374151]"
               />
             </div>
@@ -288,10 +288,10 @@ export default function Calculator() {
               <label className="input-label">Years of Ownership</label>
               <div className="relative">
                 <input 
-                  type="number"
+                  type="number" min="0"
                   value={inputs.yearsOfOwnership || ""}
                   placeholder="10"
-                  onChange={(e) => setInputs({...inputs, yearsOfOwnership: parseInt(e.target.value) || 1})}
+                  onChange={(e) => setInputs({...inputs, yearsOfOwnership: Math.max(1, parseInt(e.target.value) || 1)})}
                   className="input-field border-[#374151] pr-12"
                 />
                 <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs opacity-40">yrs</span>
@@ -302,10 +302,10 @@ export default function Calculator() {
           <div className="input-group">
             <label className="input-label">Annual Income ($) <span className="text-[10px] uppercase tracking-wider opacity-40 ml-1 font-normal">(optional)</span></label>
             <input 
-              type="number"
+              type="number" min="0"
               value={inputs.annualIncome || ""}
               placeholder="$120,000"
-              onChange={(e) => setInputs({...inputs, annualIncome: parseInt(e.target.value) || 0})}
+              onChange={(e) => setInputs({...inputs, annualIncome: Math.max(0, parseInt(e.target.value) || 0)})}
               className="input-field border-[#374151]"
             />
           </div>
@@ -324,7 +324,7 @@ export default function Calculator() {
 
       {/* Results Dashboard */}
       <section className="space-y-8">
-        {hasCalculated ? (
+        {hasCalculated && inputs.monthlyHOA > 0 && inputs.annualIncome > 0 ? (
           <div className="bg-[#EFF6FF] border-2 border-[#2563EB] rounded-2xl p-6 md:p-8 shadow-sm space-y-6">
             <h3 className="text-xl font-serif font-bold text-primary mb-4">Your Lifetime Costs Analysis</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -382,7 +382,7 @@ export default function Calculator() {
           </div>
         )}
 
-        {hasCalculated && (
+        {hasCalculated && inputs.monthlyHOA > 0 && inputs.annualIncome > 0 && (
           <>
             <div className="card border-none shadow-xl pb-0">
               <h3 className="text-xl font-bold mb-6">HOA Fee Growth Projection</h3>

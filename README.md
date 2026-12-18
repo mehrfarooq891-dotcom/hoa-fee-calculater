@@ -46,3 +46,9 @@ This project is built with React and Vite, optimized for high performance and SE
 
 
 
+
+## HOA Fee Calculator Extension
+
+- [HOA Fee Calculator Extension on Chrome Web Store](https://chromewebstore.google.com/detail/hoa-fee-calculator/pphbfleolckdmfnfnecmepoimfoaejlej)
+- [HOA Fee Calculator Extension on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hoa-fee-calculator-%E2%80%94-quic/eiifcblinfiamdfomehmljcmhljmemjd)
+- [HOA Fee Calculator Extension on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hoa-fee-calculator/)

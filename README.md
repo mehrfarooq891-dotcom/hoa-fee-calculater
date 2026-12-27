@@ -52,3 +52,8 @@ This project is built with React and Vite, optimized for high performance and SE
 
 - [HOA Fee Calculator Extension on Chrome Web Store](https://chromewebstore.google.com/detail/hoa-fee-calculator/pphbfleolckdmnfnecmepoimfoaejlej)
 - [HOA Fee Calculator Extension on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hoa-fee-calculator-%E2%80%94-quic/eiifcblinfiamdfomehmljcmhljmemjd)
+
+
+## 27 December 2026 — HOA Elevator and Roof Reserves
+
+Elevator and roof reserves reveal much about future assessments. Compare dues with reserve funding, remaining life and assessment risk using the [HOA Fee Calculator](https://hoafeecalculator.com).

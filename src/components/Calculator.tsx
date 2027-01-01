@@ -18,7 +18,7 @@ const defaultInputs: CalculatorInputs = {
 };
 
 function computeOutputs(inputs: CalculatorInputs): CalculatorOutputs {
-  const { monthlyHOA, annualIncrease, yearsOfOwnership, annualIncome } = inputs;
+  const monthlyHOA = Math.max(0, inputs.monthlyHOA || 0); const annualIncrease = Math.min(100, Math.max(0, inputs.annualIncrease || 0)); const yearsOfOwnership = Math.min(50, Math.max(1, Math.floor(inputs.yearsOfOwnership) || 1)); const annualIncome = Math.max(0, inputs.annualIncome || 0);
   let total = 0;
   let currentMonthly = monthlyHOA;
   const yearlyData = [];
@@ -134,7 +134,7 @@ export default function Calculator() {
   }, [inputs]);
 
   const calculate = () => {
-    const { monthlyHOA, annualIncrease, yearsOfOwnership, annualIncome } = inputs;
+    const monthlyHOA = Math.max(0, inputs.monthlyHOA || 0); const annualIncrease = Math.min(100, Math.max(0, inputs.annualIncrease || 0)); const yearsOfOwnership = Math.min(50, Math.max(1, Math.floor(inputs.yearsOfOwnership) || 1)); const annualIncome = Math.max(0, inputs.annualIncome || 0);
     let total = 0;
     let currentMonthly = monthlyHOA;
     const yearlyData = [];

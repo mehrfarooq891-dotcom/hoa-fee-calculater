@@ -57,7 +57,7 @@ function LegalFooter() {
         </div>
       </div>
       <div className="max-w-7xl mx-auto pt-12 mt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] uppercase tracking-widest font-bold">
-        <span>&copy; 2026 HOAFeeCalculator.com — Free HOA Cost Data for All 50 States.</span>
+        <span>&copy; 2027 HOAFeeCalculator.com — Free HOA Cost Data for All 50 States.</span>
         <div className="flex gap-8">
           <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
           <Link to="/terms-of-service" className="hover:text-white transition-colors">Terms of Service</Link>

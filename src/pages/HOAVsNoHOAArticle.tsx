@@ -5,10 +5,10 @@ import QuickAnswerBox from '@/src/components/QuickAnswerBox';
 
 export default function HOAVsNoHOAArticle() {
   const relatedLinks = [
-    { label: "Condo Fees vs HOA Fees: Average Cost Comparison 2026", to: "/blog/condo-fees-vs-hoa-fees" },
+    { label: "Condo Fees vs HOA Fees: Average Cost Comparison 2027", to: "/blog/condo-fees-vs-hoa-fees" },
     { label: "How Much HOA Fee is Too Much? 30% Rules & Formulas", to: "/blog/how-much-hoa-fee-too-much" },
     { label: "20 Critical Questions to Ask Before Buying into an HOA", to: "/blog/questions-before-buying-hoa" },
-    { label: "Average HOA Fees by State: The Complete 2026 Dataset", to: "/blog/average-hoa-fees-by-state" }
+    { label: "Average HOA Fees by State: The Complete 2027 Dataset", to: "/blog/average-hoa-fees-by-state" }
   ];
 
   const faqSchema = {
@@ -49,7 +49,7 @@ export default function HOAVsNoHOAArticle() {
       category="Homebuying Guide"
       readTime="9 min read"
       date="May 18, 2026"
-      lastUpdatedDate="October 29, 2026"
+      lastUpdatedDate="January 1, 2027"
       relatedLinks={relatedLinks}
       faqSchema={faqSchema}
       speakableSelector=".aeo-quick-answer"

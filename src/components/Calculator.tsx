@@ -18,12 +18,12 @@ const defaultInputs: CalculatorInputs = {
 };
 
 function computeOutputs(inputs: CalculatorInputs): CalculatorOutputs {
-  const { monthlyHOA, annualIncrease, yearsOfOwnership, annualIncome } = inputs;
+  const monthlyHOA = Math.max(0, inputs.monthlyHOA || 0); const annualIncrease = Math.min(100, Math.max(0, inputs.annualIncrease || 0)); const yearsOfOwnership = Math.min(50, Math.max(1, Math.floor(inputs.yearsOfOwnership) || 1)); const annualIncome = Math.max(0, inputs.annualIncome || 0);
   let total = 0;
   let currentMonthly = monthlyHOA;
   const yearlyData = [];
   let totalAtOwnership = 0;
-  const totalYearsToCalculate = Math.max(30, yearsOfOwnership);
+  const totalYearsToCalculate = Math.min(50, Math.max(1, yearsOfOwnership || 1));
 
   for (let i = 1; i <= totalYearsToCalculate; i++) {
     const annualCost = currentMonthly * 12;
@@ -39,7 +39,7 @@ function computeOutputs(inputs: CalculatorInputs): CalculatorOutputs {
     currentMonthly *= (1 + annualIncrease / 100);
   }
 
-  const avgMonthly = totalAtOwnership / (yearsOfOwnership * 12);
+  const avgMonthly = totalAtOwnership / (totalYearsToCalculate * 12);
   const ratio = annualIncome > 0 ? (monthlyHOA * 12 / annualIncome) * 100 : 0;
 
   let score: 'A' | 'B' | 'C' | 'D' = 'A';
@@ -62,12 +62,7 @@ export default function Calculator() {
 
   const [hasCalculated, setHasCalculated] = useState(false);
   const [email, setEmail] = useState('');
-  const [isUnlocked, setIsUnlocked] = useState(() => {
-    if (typeof window !== 'undefined') {
-      return localStorage.getItem('hoa_30yr_unlocked') === 'true';
-    }
-    return false;
-  });
+  const [isUnlocked, setIsUnlocked] = useState(true);
   const [emailError, setEmailError] = useState('');
 
   const handleUnlock = (e: React.FormEvent) => {
@@ -139,14 +134,14 @@ export default function Calculator() {
   }, [inputs]);
 
   const calculate = () => {
-    const { monthlyHOA, annualIncrease, yearsOfOwnership, annualIncome } = inputs;
+    const monthlyHOA = Math.max(0, inputs.monthlyHOA || 0); const annualIncrease = Math.min(100, Math.max(0, inputs.annualIncrease || 0)); const yearsOfOwnership = Math.min(50, Math.max(1, Math.floor(inputs.yearsOfOwnership) || 1)); const annualIncome = Math.max(0, inputs.annualIncome || 0);
     let total = 0;
     let currentMonthly = monthlyHOA;
     const yearlyData = [];
 
-    // Always calculate at least 30 years for the breakdown table, but use yearsOfOwnership for the summary
+    // Breakdown follows the selected ownership period.
     let totalAtOwnership = 0;
-    const totalYearsToCalculate = Math.max(30, yearsOfOwnership);
+    const totalYearsToCalculate = Math.min(50, Math.max(1, yearsOfOwnership || 1));
 
     for (let i = 1; i <= totalYearsToCalculate; i++) {
       const annualCost = currentMonthly * 12;
@@ -162,7 +157,7 @@ export default function Calculator() {
       currentMonthly *= (1 + annualIncrease / 100);
     }
 
-    const avgMonthly = totalAtOwnership / (yearsOfOwnership * 12);
+    const avgMonthly = totalAtOwnership / (totalYearsToCalculate * 12);
     const ratio = annualIncome > 0 ? (monthlyHOA * 12 / annualIncome) * 100 : 0;
 
     let score: 'A' | 'B' | 'C' | 'D' = 'A';
@@ -393,7 +388,7 @@ export default function Calculator() {
 
             <div className="card border-none shadow-xl p-0 overflow-hidden">
               <div className="px-8 py-6 border-b border-border">
-                <h3 className="text-xl font-bold italic">Year-by-Year Breakdown</h3>
+                <h3 className="text-xl font-bold italic">Year-by-Year Breakdown ({inputs.yearsOfOwnership} years)</h3>
               </div>
               <div className={cn(
                 "overflow-x-auto relative transition-all duration-500",
@@ -418,7 +413,7 @@ export default function Calculator() {
                     ))}
 
                     {/* Years 11-30 are shown either blurred (locked) or clear (unlocked) */}
-                    {outputs.yearlyData.slice(10, 30).map((d) => (
+                    {outputs.yearlyData.slice(10).map((d) => (
                       <tr 
                         key={d.year} 
                         className={cn(

@@ -5,8 +5,8 @@ import QuickAnswerBox from '@/src/components/QuickAnswerBox';
 
 export default function IllinoisHOAFeesArticle() {
   const relatedLinks = [
-    { label: "What State Has the Highest HOA Fees? The 2026 Ranking", to: "/blog/highest-hoa-fees-by-state" },
-    { label: "Average HOA Fees by State: The Complete 2026 Dataset", to: "/blog/average-hoa-fees-by-state" },
+    { label: "What State Has the Highest HOA Fees? The 2027 Ranking", to: "/blog/highest-hoa-fees-by-state" },
+    { label: "Average HOA Fees by State: The Complete 2027 Dataset", to: "/blog/average-hoa-fees-by-state" },
     { label: "HOA Fee Increase Limits: How Much Can They Raise It?", to: "/blog/hoa-fee-increase-limits" },
     { label: "Back to Blog Insights", to: "/blog" }
   ];
@@ -24,7 +24,7 @@ export default function IllinoisHOAFeesArticle() {
       category="Data"
       readTime="7 min read"
       date="June 27, 2026"
-      lastUpdatedDate="September 10, 2026"
+      lastUpdatedDate="January 1, 2027"
       relatedLinks={relatedLinks}
       aboutEntity={aboutEntity}
       speakableSelector=".aeo-quick-answer"

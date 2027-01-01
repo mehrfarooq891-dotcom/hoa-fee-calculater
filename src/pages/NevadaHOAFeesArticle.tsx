@@ -4,8 +4,8 @@ import BlogArticleLayout from '@/src/components/BlogArticleLayout';
 
 export default function NevadaHOAFeesArticle() {
   const relatedLinks = [
-    { label: "What State Has the Highest HOA Fees? The 2026 Ranking", to: "/blog/highest-hoa-fees-by-state" },
-    { label: "Average HOA Fees by State: The Complete 2026 Dataset", to: "/blog/average-hoa-fees-by-state" },
+    { label: "What State Has the Highest HOA Fees? The 2027 Ranking", to: "/blog/highest-hoa-fees-by-state" },
+    { label: "Average HOA Fees by State: The Complete 2027 Dataset", to: "/blog/average-hoa-fees-by-state" },
     { label: "HOA Fee Increase Limits: How Much Can They Raise It?", to: "/blog/hoa-fee-increase-limits" },
     { label: "Back to Blog Insights", to: "/blog" }
   ];
@@ -13,7 +13,7 @@ export default function NevadaHOAFeesArticle() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "HOA Fees in Nevada: Las Vegas, Henderson & Reno Guide 2026",
+    "headline": "HOA Fees in Nevada: Las Vegas, Henderson & Reno Guide 2027",
     "description": "An exhaustive guide to average HOA fees in Nevada. Compare high-rise Las Vegas Strip condo fees with suburban master-planned developments in Summerlin, Henderson, and Reno.",
     "datePublished": "2026-06-28T08:00:00Z",
     "dateModified": "2026-06-28T08:00:00Z",
@@ -38,7 +38,7 @@ export default function NevadaHOAFeesArticle() {
 
   return (
     <BlogArticleLayout
-      title="HOA Fees in Nevada: Las Vegas, Henderson & Reno Guide 2026"
+      title="HOA Fees in Nevada: Las Vegas, Henderson & Reno Guide 2027"
       description="Nevada has more HOA communities per capita than almost any other state — over 3,200 registered associations statewide. Discover how much you'll pay."
       category="Data"
       readTime="7 min read"

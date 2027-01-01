@@ -4,8 +4,8 @@ import BlogArticleLayout from '@/src/components/BlogArticleLayout';
 
 export default function GeorgiaHOAFeesArticle() {
   const relatedLinks = [
-    { label: "What State Has the Highest HOA Fees? The 2026 Ranking", to: "/blog/highest-hoa-fees-by-state" },
-    { label: "Average HOA Fees by State: The Complete 2026 Dataset", to: "/blog/average-hoa-fees-by-state" },
+    { label: "What State Has the Highest HOA Fees? The 2027 Ranking", to: "/blog/highest-hoa-fees-by-state" },
+    { label: "Average HOA Fees by State: The Complete 2027 Dataset", to: "/blog/average-hoa-fees-by-state" },
     { label: "HOA Fee Increase Limits: How Much Can They Raise It?", to: "/blog/hoa-fee-increase-limits" },
     { label: "Back to Blog Insights", to: "/blog" }
   ];

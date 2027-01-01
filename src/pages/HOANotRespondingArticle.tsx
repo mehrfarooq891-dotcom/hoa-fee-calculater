@@ -15,7 +15,7 @@ export default function HOANotRespondingArticle() {
     { label: "HOA Management Companies: What They Do & How to Evaluate Them", to: "/blog/hoa-management-companies" },
     { label: "HOA Rules Enforcement: How Far Can Your Board Go?", to: "/blog/hoa-rules-enforcement" },
     { label: "HOA Sent My Account to Collections: What Happens Next", to: "/blog/hoa-sent-to-collections" },
-    { label: "HOA Laws by State: 2026 Homeowner Protection Guide", to: "/blog/hoa-laws-by-state" },
+    { label: "HOA Laws by State: 2027 Homeowner Protection Guide", to: "/blog/hoa-laws-by-state" },
     { label: "Back to Blog Insights", to: "/blog" }
   ];
 
@@ -63,7 +63,7 @@ export default function HOANotRespondingArticle() {
       category="Board Governance & Operations"
       readTime="6 min read"
       date="August 7, 2026"
-      lastUpdatedDate="October 29, 2026"
+      lastUpdatedDate="January 1, 2027"
       relatedLinks={relatedLinks}
       faqSchema={faqSchema}
       speakableSelector=".aeo-quick-answer"

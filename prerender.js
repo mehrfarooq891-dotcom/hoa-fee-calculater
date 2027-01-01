@@ -19,7 +19,7 @@ const routes = [
     path: '/',
     title: 'HOA Fee Calculator - Free Monthly & Lifetime Dues Estimator 2026',
     description: 'Calculate your monthly HOA fees, inflation projections, and total housing costs across all 50 states with our free, instant calculator.',
-    h1: 'HOA Fee Calculator 2026'
+    h1: 'HOA Fee Calculator 2027'
   },
   {
     path: '/about',
@@ -41,13 +41,13 @@ const routes = [
   },
   {
     path: '/states',
-    title: 'HOA Fees by State - 2026 National Directory & Law Guide | HOAFeeCalculator.com',
+    title: 'HOA Fees by State - 2027 National Directory & Law Guide | HOAFeeCalculator.com',
     description: 'Browse average HOA fees, state-specific laws, reserve requirements, and legislative rights across all 50 US states.',
     h1: 'HOA Fees & Laws by State Directory'
   },
   {
     path: '/cities',
-    title: 'HOA Fees by City - 2026 Local Metro Guides | HOAFeeCalculator.com',
+    title: 'HOA Fees by City - 2027 Local Metro Guides | HOAFeeCalculator.com',
     description: 'Explore average HOA fees, condo rates, and local association trends across major American metropolitan cities.',
     h1: 'HOA Fees by City'
   },
@@ -106,9 +106,9 @@ states.forEach(stateSlug => {
   const displayName = stateSlug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
   routes.push({
     path: `/states/${stateSlug}`,
-    title: `${displayName} HOA Fees 2026 | Average Costs & Calculator`,
+    title: `${displayName} HOA Fees 2027 | Average Costs & Calculator`,
     description: `Calculate HOA fees in ${displayName}. See average costs by city, legal rules, and estimate your lifetime HOA expenses.`,
-    h1: `${displayName} HOA Fees 2026`
+    h1: `${displayName} HOA Fees 2027`
   });
 });
 
@@ -129,9 +129,9 @@ const citiesData = {
 Object.entries(citiesData).forEach(([slug, info]) => {
   routes.push({
     path: `/cities/${slug}`,
-    title: `HOA Fee Calculator ${info.city}, ${info.state} 2026 | Average Costs & Estimates`,
+    title: `HOA Fee Calculator ${info.city}, ${info.state} 2027 | Average Costs & Estimates`,
     description: `Calculate HOA fees in ${info.city}, ${info.state}. See average monthly costs, neighborhood comparisons, and estimate your lifetime HOA expenses.`,
-    h1: `${info.city}, ${info.state} HOA Fee Calculator 2026`
+    h1: `${info.city}, ${info.state} HOA Fee Calculator 2027`
   });
 });
 

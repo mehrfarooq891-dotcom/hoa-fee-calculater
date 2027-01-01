@@ -9,14 +9,14 @@ export interface ArticleData {
 export const ALL_ARTICLES: ArticleData[] = [
   {
     title: "Inherited House Unpaid HOA Fees: Who Pays & Lien Risks",
-    excerpt: "Inherited a house with unpaid HOA fees? Learn if heirs or the estate owe delinquent dues, how probate delays liens, and how to sell or settle in 2026.",
+    excerpt: "Inherited a house with unpaid HOA fees? Learn if heirs or the estate owe delinquent dues, how probate delays liens, and how to sell or settle in 2027.",
     date: "August 30, 2026",
     category: "Legal & Foreclosure",
     slug: "/blog/inherited-house-unpaid-hoa-fees"
   },
   {
-    title: "Average Condo Fees 2026: Monthly Costs & City Breakdowns",
-    excerpt: "What is the average condo fee in 2026? Compare typical monthly costs across 4 building archetypes, major cities (Miami, NYC, Chicago, Austin), reserve laws, and what is included.",
+    title: "Average Condo Fees 2027: Monthly Costs & City Breakdowns",
+    excerpt: "What is the average condo fee in 2027? Compare typical monthly costs across 4 building archetypes, major cities (Miami, NYC, Chicago, Austin), reserve laws, and what is included.",
     date: "August 27, 2026",
     category: "Buying Guides",
     slug: "/blog/average-condo-fees"
@@ -85,7 +85,7 @@ export const ALL_ARTICLES: ArticleData[] = [
     slug: "/blog/hoa-laws-by-state"
   },
   {
-    title: "Condo Fees vs HOA Fees: Average Cost Comparison 2026",
+    title: "Condo Fees vs HOA Fees: Average Cost Comparison 2027",
     excerpt: "Compare average condo fees vs HOA fees across top states. See cost differences, coverage items, and calculate your monthly housing budget.",
     date: "August 1, 2026",
     category: "Buying Guides",
@@ -99,7 +99,7 @@ export const ALL_ARTICLES: ArticleData[] = [
     slug: "/blog/hoa-dues-explained"
   },
   {
-    title: "What is an HOA Fee? Complete Guide 2026",
+    title: "What is an HOA Fee? Complete Guide 2027",
     excerpt: "Discover what an HOA fee is, average costs by property type, what dues cover, how they are calculated, and legal consequences of non-payment.",
     date: "July 28, 2026",
     category: "Buying Guides",
@@ -162,7 +162,7 @@ export const ALL_ARTICLES: ArticleData[] = [
     slug: "/blog/hoa-fees-colorado"
   },
   {
-    title: "HOA Fees in Nevada: Las Vegas, Henderson & Reno Guide 2026",
+    title: "HOA Fees in Nevada: Las Vegas, Henderson & Reno Guide 2027",
     excerpt: "Nevada has over 3,200 registered HOAs. Compare Las Vegas Strip condos, Summerlin master plans, Henderson, and NRS Chapter 116 reserve requirements.",
     date: "June 28, 2026",
     category: "State Guides",
@@ -197,8 +197,8 @@ export const ALL_ARTICLES: ArticleData[] = [
     slug: "/blog/hoa-fee-increase-limits"
   },
   {
-    title: "What State Has the Highest HOA Fees? The 2026 Ranking",
-    excerpt: "Hawaii tops the list at $900+/month average — discover how Hawaii, New York, California, and Florida compare with statutory drivers.",
+    title: "What State Has the Highest HOA Fees? The 2027 Ranking",
+    excerpt: "Hawaii tops our planning-estimate list at $790/month — discover how Hawaii, New York, California, and Florida compare with statutory drivers.",
     date: "June 23, 2026",
     category: "State Guides",
     slug: "/blog/highest-hoa-fees-by-state"
@@ -386,7 +386,7 @@ export const ALL_ARTICLES: ArticleData[] = [
     slug: "/blog/hoa-vs-no-hoa"
   },
   {
-    title: "HOA Fees in Texas: Complete City-by-City Guide 2026",
+    title: "HOA Fees in Texas: Complete City-by-City Guide 2027",
     excerpt: "Compare average monthly HOA fees across Dallas, Houston, Austin, and San Antonio alongside Chapter 209 rights and developer fee spikes.",
     date: "May 17, 2026",
     category: "State Guides",
@@ -408,7 +408,7 @@ export const ALL_ARTICLES: ArticleData[] = [
   },
   {
     title: "Average HOA Fees by State in 2026 — Full 50-State Breakdown",
-    excerpt: "Discover average monthly HOA fees across all 50 US states in 2026. Review high-density master policies, legislative updates, and complete financial data.",
+    excerpt: "Discover average monthly HOA fees across all 50 US states in 2027. Review high-density master policies, legislative updates, and complete financial data.",
     date: "May 12, 2026",
     category: "State Guides",
     slug: "/blog/average-hoa-fees-by-state"

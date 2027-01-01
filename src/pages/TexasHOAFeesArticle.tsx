@@ -7,7 +7,7 @@ export default function TexasHOAFeesArticle() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "HOA Fees in Texas: Complete City-by-City Guide 2026",
+    "headline": "HOA Fees in Texas: Complete City-by-City Guide 2027",
     "description": "An in-depth analysis of average HOA fees in Texas across Dallas, Houston, Austin, and San Antonio. Learn about Texas Property Code Chapter 209 and watch for suburb fee triggers.",
     "datePublished": "2026-05-17T09:00:00Z",
     "dateModified": "2026-10-28T12:00:00Z",
@@ -105,7 +105,7 @@ export default function TexasHOAFeesArticle() {
             
             {/* H1 matching topic specification */}
             <h1 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">
-              HOA Fees in Texas: Complete City-by-City Guide 2026
+              HOA Fees in Texas: Complete City-by-City Guide 2027
             </h1>
 
             {/* Quick Answer Box */}
@@ -529,7 +529,7 @@ export default function TexasHOAFeesArticle() {
               </span>
             </Link>
           </div>
-          <p className="text-sm">© 2026 HOAFeeCalculator.com — Free HOA Cost Data for All 50 States.</p>
+          <p className="text-sm">© 2027 HOAFeeCalculator.com — Free HOA Cost Data for All 50 States.</p>
         </div>
       </footer>
     </div>

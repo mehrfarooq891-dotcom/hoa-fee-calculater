@@ -5,7 +5,7 @@ import BlogArticleLayout from '@/src/components/BlogArticleLayout';
 export default function HOAFeeIncreaseLimitsArticle() {
   const relatedLinks = [
     { label: "How to Lower Your Monthly HOA Fees Safely", to: "/blog/lower-hoa-fees" },
-    { label: "Average HOA Fees by State: The 2026 Dataset", to: "/blog/average-hoa-fees-by-state" },
+    { label: "Average HOA Fees by State: The 2027 Dataset", to: "/blog/average-hoa-fees-by-state" },
     { label: "What happens if you don't pay HOA fees?", to: "/blog/dont-pay-hoa-fees" },
     { label: "Back to Blog Insights", to: "/blog" }
   ];

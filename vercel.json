@@ -3,16 +3,22 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "hoafeecalculator.com" }],
+      "destination": "https://www.hoafeecalculator.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/blog/hoa-fees-texas-guide",
       "destination": "/blog/hoa-fees-texas",
       "permanent": true
     }
   ],
-  "rewrites": [
+  "headers": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
     }
-  ]
+  ],
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
-

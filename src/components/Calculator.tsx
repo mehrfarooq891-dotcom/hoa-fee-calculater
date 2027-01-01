@@ -245,7 +245,7 @@ export default function Calculator() {
               <span className="absolute left-4 top-1/2 -translate-y-1/2 text-primary opacity-40">$</span>
               <input 
                 type="number" min="0"
-                value={inputs.propertyValue || ""}
+                aria-label="Property Value" value={inputs.propertyValue || ""}
                 placeholder="$400,000"
                 onChange={(e) => setInputs({...inputs, propertyValue: Math.max(0, parseInt(e.target.value) || 0)})}
                 className="input-field border-[#374151] pl-8"
@@ -259,7 +259,7 @@ export default function Calculator() {
               <span className="absolute left-4 top-1/2 -translate-y-1/2 text-primary opacity-40">$</span>
               <input 
                 type="number" min="0"
-                value={inputs.monthlyHOA || ""}
+                aria-label="Monthly HOA Fee" value={inputs.monthlyHOA || ""}
                 placeholder="$250"
                 onChange={(e) => setInputs({...inputs, monthlyHOA: Math.max(0, parseInt(e.target.value) || 0)})}
                 className="input-field border-[#374151] pl-8"
@@ -273,7 +273,7 @@ export default function Calculator() {
               <input 
                 type="number" min="0"
                 step="0.5"
-                value={inputs.annualIncrease || ""}
+                aria-label="Annual Increase (%)" value={inputs.annualIncrease || ""}
                 placeholder="3%"
                 onChange={(e) => setInputs({...inputs, annualIncrease: Math.max(0, parseFloat(e.target.value) || 0)})}
                 className="input-field border-[#374151]"
@@ -284,7 +284,7 @@ export default function Calculator() {
               <div className="relative">
                 <input 
                   type="number" min="0"
-                  value={inputs.yearsOfOwnership || ""}
+                  aria-label="Years of Ownership" value={inputs.yearsOfOwnership || ""}
                   placeholder="10"
                   onChange={(e) => setInputs({...inputs, yearsOfOwnership: Math.max(1, parseInt(e.target.value) || 1)})}
                   className="input-field border-[#374151] pr-12"
@@ -298,7 +298,7 @@ export default function Calculator() {
             <label className="input-label">Annual Income ($) <span className="text-[10px] uppercase tracking-wider opacity-40 ml-1 font-normal">(optional)</span></label>
             <input 
               type="number" min="0"
-              value={inputs.annualIncome || ""}
+              aria-label="Annual Income" value={inputs.annualIncome || ""}
               placeholder="$120,000"
               onChange={(e) => setInputs({...inputs, annualIncome: Math.max(0, parseInt(e.target.value) || 0)})}
               className="input-field border-[#374151]"

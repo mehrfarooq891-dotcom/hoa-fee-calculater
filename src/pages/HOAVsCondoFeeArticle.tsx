@@ -229,7 +229,7 @@ export default function HOAVsCondoFeeArticle() {
         </p>
 
         <p>
-          Nationwide, average HOA fees for a single-family house cluster between <strong className="text-slate-900 font-bold">$150 and $400 per month</strong> (with some suburb communities billed annually at $400 - $900/year). Conversely, the standard average monthly condominium association fee approaches <strong className="text-slate-900 font-bold">$300 to $700+ per month</strong>, easily rising past $1,200 in luxury high-rises (compare with our state-by-state analysis in <Link to="/blog/average-hoa-fees-by-state" className="text-accent underline font-semibold">average HOA fees by state</Link> and <Link to="/blog/condo-hoa-fees-nyc" className="text-accent underline font-semibold">NYC condo HOA fees</Link>).
+          Fees vary widely by association; many single-family examples fall between <strong className="text-slate-900 font-bold">$150 and $400 per month</strong> (with some suburb communities billed annually at $400 - $900/year). Conversely, condominium association fees in amenity-heavy buildings often reach <strong className="text-slate-900 font-bold">$300 to $700+ per month</strong>, easily rising past $1,200 in luxury high-rises (compare with our state-by-state analysis in <Link to="/blog/average-hoa-fees-by-state" className="text-accent underline font-semibold">average HOA fees by state</Link> and <Link to="/blog/condo-hoa-fees-nyc" className="text-accent underline font-semibold">NYC condo HOA fees</Link>).
         </p>
 
         {/* Pull Quote */}

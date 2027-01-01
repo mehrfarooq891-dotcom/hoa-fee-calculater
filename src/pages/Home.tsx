@@ -14,7 +14,7 @@ export default function Home() {
   const consolidatedFaqs = [
     {
       q: "How much are average HOA fees in 2027?",
-      a: "Nationwide, average HOA fees in 2026 range from $200 to $400 per month for single-family homes in suburban developments, and between $300 and $700+ per month for townhouses and condominiums with shared amenities. In premium urban high-rises or luxury coastal enclaves in New York, San Francisco, or Miami, monthly common charges frequently exceed $1,200 to $2,500. Lower-density inland states like Arkansas, Mississippi, and Indiana maintain significantly lower monthly averages (typically $140 to $190/month) because they require fewer full-time staff, have lower commercial insurance premiums, and maintain simpler shared infrastructure."
+      a: "For 2027 budgeting, use the association actual dues. The Census Bureau ACS 2025 median HOA/condo fee was $137/month among owner-occupants paying a fee, and an AHS 2023 analysis put the mean at about $244/month; condo and amenity-heavy associations can cost far more."
     },
     {
       q: "Are HOA fees tax deductible?",

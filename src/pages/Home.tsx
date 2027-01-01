@@ -107,7 +107,7 @@ export default function Home() {
           <Calculator />
         </section>
 
-        {/* REALTOR EMBED SECTION */}
+        {/* UPDATED 28 DECEMBER 2026 */}<section className="py-12 px-6 max-w-7xl mx-auto"><div className="bg-bg-light border border-border/80 rounded-3xl p-8 md:p-12 max-w-4xl mx-auto"><p className="text-sm font-bold text-accent uppercase tracking-wide mb-3">Updated 28 December 2026</p><h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-4">Why your 2027 HOA budget letter is higher</h2><p className="text-lg text-primary opacity-80 mb-4 leading-relaxed">Assessments rose 50.5% from 2021 to 2025, driven by insurance up 75%, utilities up 63% and reserves up 44%. Vantaca 2026 data puts the median special assessment at $1,100, so a higher 2027 budget letter may reflect those same cost pressures rather than a one-off increase.</p><p className="text-lg text-primary opacity-80 mb-8 leading-relaxed">Enter your new monthly dues and an annual increase to see what the change could cost over the years you own your home.</p><a href="#calculator" className="inline-block bg-accent hover:bg-accent/90 text-white font-bold py-3.5 px-8 rounded-full transition-all">Calculate your HOA cost</a></div></section>{/* REALTOR EMBED SECTION */}
         <section className="py-12 px-6 max-w-7xl mx-auto">
           <div className="bg-bg-light border border-border/80 rounded-3xl p-8 md:p-12 text-center max-w-4xl mx-auto shadow-sm">
             <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-4">

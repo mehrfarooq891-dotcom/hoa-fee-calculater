@@ -299,21 +299,21 @@ export default function Home() {
                 <div className="flex gap-4">
                    <div className="h-10 w-10 btn-primary rounded-xl flex items-center justify-center p-0">🏗️</div>
                    <div>
-                      <h4 className="font-bold">Maintenance</h4>
+                      <h3 className="font-bold">Maintenance</h3>
                       <p className="text-sm opacity-80">Roof, exterior, and common area upkeep.</p>
                    </div>
                 </div>
                 <div className="flex gap-4">
                    <div className="h-10 w-10 btn-primary rounded-xl flex items-center justify-center p-0">🏊</div>
                    <div>
-                      <h4 className="font-bold">Amenities</h4>
+                      <h3 className="font-bold">Amenities</h3>
                       <p className="text-sm opacity-80">Pool, gym, clubhouse, and parks access.</p>
                    </div>
                 </div>
                 <div className="flex gap-4">
                    <div className="h-10 w-10 btn-primary rounded-xl flex items-center justify-center p-0">🛡️</div>
                    <div>
-                      <h4 className="font-bold">Insurance</h4>
+                      <h3 className="font-bold">Insurance</h3>
                       <p className="text-sm opacity-80">Master policies covering communal structures.</p>
                    </div>
                 </div>

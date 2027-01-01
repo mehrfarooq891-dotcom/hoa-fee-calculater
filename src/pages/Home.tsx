@@ -140,7 +140,7 @@ export default function Home() {
               title="Quick Answer: How HOA Fees Work & Lifetime Cost"
               answer="A Homeowners Association (HOA) fee is a recurring assessment paid by property owners in managed subdivisions, townhouses, and condos to maintain common grounds, community amenities, and reserve funds. For 2027 budgeting, use the association actual dues rather than a national range: the Census Bureau ACS 2025 median HOA/condo fee was $137/month among owner-occupants paying a fee, while an AHS 2023 analysis put the mean at about $244/month. At 3% annual increases, a $350 monthly fee totals about $199,800 over 30 years."
               highlights={[
-                { label: "US Median HOA", value: "$200 - $400 / mo" },
+                { label: "US Median (ACS 2025)", value: "$137 / mo" },
                 { label: "Mean (AHS 2023)", value: "about $244 / mo" },
                 { label: "30-Yr at $350/mo, 3%", value: "about $199,800" }
               ]}
@@ -168,7 +168,7 @@ export default function Home() {
                 {[
                   "✓ No signup required",
                   "✓ All 50 States — Select Below",
-                  "✓ 2027 Updated Data",
+                  "✓ Updated for 2027",
                   "✓ Instant Results"
                 ].map((badge, i) => (
                   <div key={i} className="flex items-center gap-2 text-sm font-bold text-primary opacity-80">
@@ -190,24 +190,24 @@ export default function Home() {
                   
                   <div className="grid grid-cols-2 gap-4 flex-grow">
                     <div className="stat-card flex flex-col justify-center p-4">
-                      <div className="stat-label text-[10px] mb-1">Average US HOA Fee</div>
+                      <div className="stat-label text-[10px] mb-1">Median Monthly Fee (ACS 2025)</div>
                       <div className="stat-value text-xl font-bold text-accent font-serif">$137<span className="text-xs font-sans font-normal text-primary/60">/mo</span></div>
                     </div>
                     <div className="stat-card flex flex-col justify-center p-4">
-                      <div className="stat-label text-[10px] mb-1">HOA Communities</div>
+                      <div className="stat-label text-[10px] mb-1">Mean Monthly Fee (AHS 2023)</div>
                       <div className="stat-value text-xl font-bold text-accent font-serif">about $244</div>
                     </div>
                     <div className="stat-card flex flex-col justify-center p-4">
-                      <div className="stat-label text-[10px] mb-1">Homeowners in HOAs</div>
-                      <div className="stat-value text-xl font-bold text-accent font-serif">74 Million</div>
+                      <div className="stat-label text-[10px] mb-1">Worked Example Fee</div>
+                      <div className="stat-value text-xl font-bold text-accent font-serif">$350/mo</div>
                     </div>
                     <div className="stat-card flex flex-col justify-center p-4">
-                      <div className="stat-label text-[10px] mb-1">Avg Annual Increase</div>
-                      <div className="stat-value text-xl font-bold text-accent font-serif">3% – 5%</div>
+                      <div className="stat-label text-[10px] mb-1">30-Year Total at 3% Increases</div>
+                      <div className="stat-value text-xl font-bold text-accent font-serif">about $199,800</div>
                     </div>
                   </div>
 
-                  <p className="text-[11px] text-primary/60 text-center mt-3">Figures are approximate industry estimates.</p>
+                  <p className="text-[11px] text-primary/60 text-center mt-3">Sources are linked in the Typical HOA Fee section below.</p>
                 </div>
               </div>
             </div>

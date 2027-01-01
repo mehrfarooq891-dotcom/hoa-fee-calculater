@@ -39,8 +39,8 @@ function computeOutputs(inputs: CalculatorInputs): CalculatorOutputs {
     currentMonthly *= (1 + annualIncrease / 100);
   }
 
-  const avgMonthly = totalAtOwnership / (yearsOfOwnership * 12);
-  const ratio = (monthlyHOA * 12 / annualIncome) * 100;
+  const avgMonthly = totalAtOwnership / (totalYearsToCalculate * 12);
+  const ratio = annualIncome > 0 ? (monthlyHOA * 12 / annualIncome) * 100 : 0;
 
   let score: 'A' | 'B' | 'C' | 'D' = 'A';
   if (ratio > 25) score = 'D';
@@ -157,8 +157,8 @@ export default function Calculator() {
       currentMonthly *= (1 + annualIncrease / 100);
     }
 
-    const avgMonthly = totalAtOwnership / (yearsOfOwnership * 12);
-    const ratio = (monthlyHOA * 12 / annualIncome) * 100;
+    const avgMonthly = totalAtOwnership / (totalYearsToCalculate * 12);
+    const ratio = annualIncome > 0 ? (monthlyHOA * 12 / annualIncome) * 100 : 0;
 
     let score: 'A' | 'B' | 'C' | 'D' = 'A';
     if (ratio > 25) score = 'D';

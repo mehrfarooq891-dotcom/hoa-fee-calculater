@@ -116,10 +116,10 @@ export default function AverageCondoFeesArticle() {
       </div>
 
       <QuickAnswerBox
-        title="Quick Answer: Average Condo Fees in 2026"
-        answer="The national average condo fee across the United States sits between $450 and $720 per month, with an overall median of approximately $540 per month for a standard two-bedroom unit. In luxury urban high-rises or full-service coastal towers (such as in New York, San Francisco, or Miami), condo fees routinely reach $950 to $1,800+ per month to cover 24/7 staff, elevators, central boilers, and master property hazard insurance. Condo fees often higher than single-family HOA fees because the association maintains the entire exterior structural envelope."
+        title="Quick Answer: Average Condo Fees in 2027"
+        answer="The condo fees vary widely; $450-$720 per month is an illustrative mid-rise planning range, not a national average, with an illustrative mid-rise planning range of $450-$720 per month (not a national median) for a standard two-bedroom unit. In luxury urban high-rises or full-service coastal towers (such as in New York, San Francisco, or Miami), condo fees routinely reach $950 to $1,800+ per month to cover 24/7 staff, elevators, central boilers, and master property hazard insurance. Condo fees often higher than single-family HOA fees because the association maintains the entire exterior structural envelope."
         highlights={[
-          { label: "US Median Condo Fee", value: "$540 / month" },
+          { label: "Illustrative Mid-Rise Example", value: "$450 - $720 / month" },
           { label: "Mid-Rise Average", value: "$450 - $720 / mo" },
           { label: "Luxury High-Rise Range", value: "$950 - $1,800+ / mo" },
           { label: "Single-Family vs. Condo", value: "40% - 150% higher" }
@@ -128,7 +128,7 @@ export default function AverageCondoFeesArticle() {
       />
 
       <p className="text-lg text-primary/90 leading-relaxed font-medium mb-6">
-        The national average condo fee in the United States currently sits between <strong>$450 and $720 per month</strong>, with an overall median of approximately <strong>$540 per month</strong> for a standard two-bedroom condominium. In major metropolitan markets and full-service coastal towers, average condo fees routinely surge to <strong>$950 to $1,800+ per month</strong>. If you are comparing single-family homes to condominiums, expect condo association dues to run anywhere from 40% to 150% higher than suburban subdivision HOA fees due to shared structural, mechanical, and insurance obligations.
+        The condo fees vary widely; an illustrative mid-rise planning range is <strong>$450 and $720 per month</strong>, with an overall median of approximately <strong>$540 per month</strong> for a standard two-bedroom condominium. In major metropolitan markets and full-service coastal towers, average condo fees routinely surge to <strong>$950 to $1,800+ per month</strong>. If you are comparing single-family homes to condominiums, expect condo association dues to run anywhere from 40% to 150% higher than suburban subdivision HOA fees due to shared structural, mechanical, and insurance obligations.
       </p>
 
       <p className="mb-6">

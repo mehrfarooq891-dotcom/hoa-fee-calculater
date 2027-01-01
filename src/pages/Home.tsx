@@ -30,7 +30,7 @@ export default function Home() {
     },
     {
       q: "What's the difference between HOA fees and condo fees?",
-      a: "Single-family HOA fees primarily fund shared neighborhood grounds, including private access roads, entry monument landscaping, storm water retention basins, and recreational amenities like swimming pools and clubhouses, leaving the exterior roof, siding, and foundation 100% to the individual homeowner. By contrast, condo fees cover all communal amenities plus the structural envelope of the physical building: exterior wall tuckpointing, flat membrane roof replacements, commercial elevator modernization, master hazard insurance policies, and central domestic hot water boilers. Because condo associations must fund multi-million-dollar structural reserve accounts, their monthly fees often higher than single-family subdivision dues."
+      a: "Single-family HOA fees primarily fund shared neighborhood grounds, including private access roads, entry monument landscaping, storm water retention basins, and recreational amenities like swimming pools and clubhouses, leaving the exterior roof, siding, and foundation 100% to the individual homeowner. By contrast, condo fees cover all communal amenities plus the structural envelope of the physical building: exterior wall tuckpointing, flat membrane roof replacements, commercial elevator modernization, master hazard insurance policies, and central domestic hot water boilers. Because condo associations must fund multi-million-dollar structural reserve accounts, their monthly fees are often higher than single-family subdivision dues."
     },
     {
       q: "Are HOA fees included in a mortgage payment?",
@@ -364,7 +364,7 @@ export default function Home() {
         <section className="py-12 px-6 bg-white"><div className="max-w-4xl mx-auto card bg-bg-light border border-border/60 p-8 md:p-10 rounded-2xl shadow-sm"><h2 className="text-2xl md:text-3xl font-serif font-bold text-primary mb-4">What Is the Typical HOA Fee?</h2><div className="space-y-4 text-primary/80 text-base md:text-lg leading-relaxed font-sans"><p>The median HOA/condo fee is $137/month (U.S. Census Bureau, ACS 2025, table B25143). The mean is higher, about $244/month in an analysis of Census AHS 2023 data, because expensive condo fees pull the average up — so the median is the better 'typical' figure.</p><p className="text-sm">Sources: <a className="underline" href="https://data.census.gov/table/ACSDT1Y2025.B25143" target="_blank" rel="noreferrer">U.S. Census Bureau ACS 2025 table B25143</a>; <a className="underline" href="https://hoa.to/guides/average-hoa-fees-statistics" target="_blank" rel="noreferrer">hoa.to average HOA fees statistics (AHS 2023 analysis)</a>. The $244 mean is not an FCAR figure.</p></div></div></section>{/* STATE DATA TABLE */}
         <section className="py-20 px-6 bg-bg-light">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-4xl font-serif font-bold mb-12 text-center text-primary">National HOA Fee Averages</h2>
+            <h2 className="text-4xl font-serif font-bold mb-12 text-center text-primary">National HOA Fee Planning Estimates</h2>
             <div className="card p-0 overflow-hidden border-none shadow-xl">
               <table className="w-full text-left">
                 <thead>

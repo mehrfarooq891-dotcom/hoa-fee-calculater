@@ -3,7 +3,7 @@
 Content/citations only. No design or AdSense change.
 
 ## $137/month median — verified
-The median monthly HOA/condo fee of $137 is from the U.S. Census Bureau American Community Survey (ACS) 2025 1-year estimates, table B25143. It is a median across owner-occupied homes that pay a fee (about $121 single-family / $186 condo). Cite as: U.S. Census Bureau, ACS 2025 1-year, table B25143 — https://data.census.gov/table/ACSDT1Y2025.B25143
+The median monthly HOA/condo fee of $137 is from the U.S. Census Bureau American Community Survey (ACS) 2025 1-year estimates, table B25143. It is a median across owner-occupied homes that pay a fee (about $121 with a mortgage / $186 without a mortgage). Cite as: U.S. Census Bureau, ACS 2025 1-year, table B25143 — https://data.census.gov/table/ACSDT1Y2025.B25143
 
 ## $244/month — FCAR attribution is wrong; qualify it
 $244 is NOT a Foundation for Community Association Research (FCAR) 2024 average. It is the mean (average) monthly fee in hoa.to's analysis of the Census American Housing Survey (AHS) 2023, pulled up by high condo fees; the median is much lower. Do not attribute $244 to FCAR.

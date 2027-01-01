@@ -39,7 +39,7 @@ export default function HighestHOAFeesByStateArticle() {
   return (
     <BlogArticleLayout
       title="What State Has the Highest HOA Fees? The 2027 Ranking"
-      description="Hawaii tops the list at $900+/month average — but three other states will surprise you. Compare Hawaii, California, New York, and Florida averages with deep statutory and economic-driver cost data."
+      description="Hawaii tops our planning-estimate list at $790/month — but three other states will surprise you. Compare Hawaii, California, New York, and Florida averages with deep statutory and economic-driver cost data."
       category="Data"
       readTime="8 min read"
       date="June 23, 2026"

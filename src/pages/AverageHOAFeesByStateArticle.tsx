@@ -166,7 +166,7 @@ export default function AverageHOAFeesByStateArticle() {
               title="Quick Answer: 2027 Average HOA Fees by State"
               answer="Average HOA fees across the United States range from $200 to $400 per month for single-family homes and $300 to $700+ per month for condominiums, with the overall nationwide median sitting at approximately $290 monthly. High-cost coastal regions command the steepest dues—led by Hawaii ($790/mo), New York ($480/mo), and California ($450/mo)—while lower-density states like Mississippi ($140/mo), Arkansas ($145/mo), and West Virginia ($155/mo) feature the lowest average association fees."
               highlights={[
-                { label: "US Median Fee", value: "$290 / month" },
+                { label: "US Median Fee", value: "$137 / month" },
                 { label: "Most Expensive", value: "Hawaii ($790/mo)" },
                 { label: "Lowest Average", value: "Mississippi ($140/mo)" }
               ]}

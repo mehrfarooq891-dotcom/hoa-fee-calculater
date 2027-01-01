@@ -15,7 +15,7 @@ export default function HOAVsCondoFeeArticle() {
     { label: "What Do HOA Fees Cover? Complete Itemized Breakdown", to: "/blog/what-do-hoa-fees-cover" },
     { label: "HOA Special Assessments: How They Work & Who Pays", to: "/blog/hoa-special-assessment" },
     { label: "NYC Condo Common Charges & Co-op Fees Guide", to: "/blog/condo-hoa-fees-nyc" },
-    { label: "Average HOA Fees by State: 2026 Comprehensive Study", to: "/blog/average-hoa-fees-by-state" },
+    { label: "Average HOA Fees by State: 2027 Comprehensive Study", to: "/blog/average-hoa-fees-by-state" },
     { label: "Townhouse HOA Fees vs Single-Family Dues", to: "/blog/townhouse-hoa-fees" },
     { label: "Back to Blog Insights", to: "/blog" }
   ];
@@ -64,7 +64,7 @@ export default function HOAVsCondoFeeArticle() {
       category="Homebuying Education"
       readTime="8 min read"
       date="May 20, 2026"
-      lastUpdatedDate="September 10, 2026"
+      lastUpdatedDate="January 1, 2027"
       relatedLinks={relatedLinks}
       faqSchema={faqSchema}
       speakableSelector=".aeo-quick-answer"

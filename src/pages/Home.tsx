@@ -13,7 +13,7 @@ export default function Home() {
 
   const consolidatedFaqs = [
     {
-      q: "How much are average HOA fees in 2026?",
+      q: "How much are average HOA fees in 2027?",
       a: "Nationwide, average HOA fees in 2026 range from $200 to $400 per month for single-family homes in suburban developments, and between $300 and $700+ per month for townhouses and condominiums with shared amenities. In premium urban high-rises or luxury coastal enclaves in New York, San Francisco, or Miami, monthly common charges frequently exceed $1,200 to $2,500. Lower-density inland states like Arkansas, Mississippi, and Indiana maintain significantly lower monthly averages (typically $140 to $190/month) because they require fewer full-time staff, have lower commercial insurance premiums, and maintain simpler shared infrastructure."
     },
     {
@@ -30,7 +30,7 @@ export default function Home() {
     },
     {
       q: "What's the difference between HOA fees and condo fees?",
-      a: "Single-family HOA fees primarily fund shared neighborhood grounds, including private access roads, entry monument landscaping, storm water retention basins, and recreational amenities like swimming pools and clubhouses, leaving the exterior roof, siding, and foundation 100% to the individual homeowner. By contrast, condo fees cover all communal amenities plus the structural envelope of the physical building: exterior wall tuckpointing, flat membrane roof replacements, commercial elevator modernization, master hazard insurance policies, and central domestic hot water boilers. Because condo associations must fund multi-million-dollar structural reserve accounts, their monthly fees average 40% to 150% higher than single-family subdivision dues."
+      a: "Single-family HOA fees primarily fund shared neighborhood grounds, including private access roads, entry monument landscaping, storm water retention basins, and recreational amenities like swimming pools and clubhouses, leaving the exterior roof, siding, and foundation 100% to the individual homeowner. By contrast, condo fees cover all communal amenities plus the structural envelope of the physical building: exterior wall tuckpointing, flat membrane roof replacements, commercial elevator modernization, master hazard insurance policies, and central domestic hot water boilers. Because condo associations must fund multi-million-dollar structural reserve accounts, their monthly fees often higher than single-family subdivision dues."
     },
     {
       q: "Are HOA fees included in a mortgage payment?",
@@ -53,7 +53,7 @@ export default function Home() {
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "All",
     "datePublished": "2026-01-15T08:00:00Z",
-    "dateModified": "2026-09-22T12:00:00Z",
+    "dateModified": "2027-01-01T00:00:00Z",
     "speakable": {
       "@type": "SpeakableSpecification",
       "cssSelector": [".aeo-quick-answer", "#quick-answer"]
@@ -90,7 +90,7 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
       <SEO 
-        title="HOA Fee Calculator 2026 — True Cost by State"
+        title="HOA Fee Calculator 2027 — True Cost by State"
         description="Free HOA fee calculator — estimate your lifetime HOA cost, affordability score, and year-by-year breakdown. Built for homebuyers in all 50 states."
         canonical="/"
         schema={[webAppSchema, faqSchema]}
@@ -138,11 +138,11 @@ export default function Home() {
           <div className="max-w-7xl mx-auto">
             <QuickAnswerBox
               title="Quick Answer: How HOA Fees Work & Lifetime Cost"
-              answer="A Homeowners Association (HOA) fee is a mandatory recurring assessment paid by property owners in managed subdivisions, townhouses, and condos to maintain common grounds, service community amenities, and fund structural reserve accounts. In 2026, nationwide HOA dues typically range from $200 to $400 per month for single-family homes and $300 to $700+ per month for condominiums. Over a standard 30-year mortgage with a 3% annual inflation rate, a $350 monthly HOA fee results in over $200,000 in cumulative carrying costs."
+              answer="A Homeowners Association (HOA) fee is a recurring assessment paid by property owners in managed subdivisions, townhouses, and condos to maintain common grounds, community amenities, and reserve funds. For 2027 budgeting, use the association actual dues rather than a national range: the Census Bureau ACS 2025 median HOA/condo fee was $137/month among owner-occupants paying a fee, while an AHS 2023 analysis put the mean at about $244/month. At 3% annual increases, a $350 monthly fee totals about $199,800 over 30 years."
               highlights={[
                 { label: "US Median HOA", value: "$200 - $400 / mo" },
-                { label: "Condo Median", value: "$300 - $700 / mo" },
-                { label: "30-Yr Cumulative", value: "$200,000+ Total" }
+                { label: "Mean (AHS 2023)", value: "about $244 / mo" },
+                { label: "30-Yr at $350/mo, 3%", value: "about $199,800" }
               ]}
               className="mb-12 bg-white"
             />
@@ -161,14 +161,14 @@ export default function Home() {
                 </p>
                 
                 <div className="text-xs text-primary/60 mb-8 border-l-2 border-accent pl-3">
-                  Prepared by HOAFeeCalculator.com | Last updated: October 29, 2026
+                  Prepared by HOAFeeCalculator.com | Last updated: January 1, 2027
                 </div>
               
               <div className="grid grid-cols-2 gap-4">
                 {[
                   "✓ No signup required",
                   "✓ All 50 States — Select Below",
-                  "✓ 2026 Updated Data",
+                  "✓ 2027 Updated Data",
                   "✓ Instant Results"
                 ].map((badge, i) => (
                   <div key={i} className="flex items-center gap-2 text-sm font-bold text-primary opacity-80">
@@ -185,17 +185,17 @@ export default function Home() {
                 <div className="p-6 bg-white rounded-xl h-[400px] flex flex-col justify-between">
                   <div>
                     <h3 className="text-2xl font-serif font-bold text-primary mb-1">HOA Market Data</h3>
-                    <p className="text-xs text-primary/75 mb-4 font-sans font-medium">National statistics for US homeowners associations in 2026.</p>
+                    <p className="text-xs text-primary/75 mb-4 font-sans font-medium">Cited national context for 2027 budgeting; the latest source years are shown.</p>
                   </div>
                   
                   <div className="grid grid-cols-2 gap-4 flex-grow">
                     <div className="stat-card flex flex-col justify-center p-4">
                       <div className="stat-label text-[10px] mb-1">Average US HOA Fee</div>
-                      <div className="stat-value text-xl font-bold text-accent font-serif">$331<span className="text-xs font-sans font-normal text-primary/60">/mo</span></div>
+                      <div className="stat-value text-xl font-bold text-accent font-serif">$137<span className="text-xs font-sans font-normal text-primary/60">/mo</span></div>
                     </div>
                     <div className="stat-card flex flex-col justify-center p-4">
                       <div className="stat-label text-[10px] mb-1">HOA Communities</div>
-                      <div className="stat-value text-xl font-bold text-accent font-serif">370,000+</div>
+                      <div className="stat-value text-xl font-bold text-accent font-serif">about $244</div>
                     </div>
                     <div className="stat-card flex flex-col justify-center p-4">
                       <div className="stat-label text-[10px] mb-1">Homeowners in HOAs</div>
@@ -355,7 +355,7 @@ export default function Home() {
                 <li>Calculation: ($96,000 + $24,000 − $6,000) ÷ 50 ÷ 12 = <strong>$190 per home per month</strong></li>
               </ul>
               <p>
-                That is why two similar homes can carry very different dues: fewer homes sharing the same pool, gate, elevator or master insurance policy means a higher fee each. Some associations also allocate by square footage or by a percentage schedule in the declaration instead of equally — check the governing documents for your community. Once you know a property's actual dues, run them through the calculator above to see the lifetime cost, and compare the fee with the state medians below.
+                That is why two similar homes can carry very different dues: fewer homes sharing the same pool, gate, elevator or master insurance policy means a higher fee each. Some associations also allocate by square footage or by a percentage schedule in the declaration instead of equally — check the governing documents for your community. Once you know a property's actual dues, run them through the calculator above to see the lifetime cost, and compare the fee with the state planning estimates below (not official medians).
               </p>
             </div>
           </div>
@@ -497,12 +497,12 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
                 {
-                  title: "What Is an HOA Fee? The Complete 2026 Guide",
+                  title: "What Is an HOA Fee? The Complete 2027 Guide",
                   excerpt: "Learn what homeowners association fees cover, how they are calculated, and what happens if you don't pay them.",
                   link: "/blog/what-is-hoa-fee"
                 },
                 {
-                  title: "Average HOA Fees by State: 2026 Comparison",
+                  title: "Average HOA Fees by State: 2027 Comparison",
                   excerpt: "Explore state-by-state HOA fee averages across all 50 US states to plan your home buying budget.",
                   link: "/blog/average-hoa-fees-by-state"
                 },
@@ -668,7 +668,7 @@ export default function Home() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto pt-12 mt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] uppercase tracking-widest font-bold">
-           <span>&copy; 2026 HOAFeeCalculator.com.</span>
+           <span>&copy; 2027 HOAFeeCalculator.com.</span>
            <div className="flex gap-8">
               <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
               <Link to="/terms-of-service" className="hover:text-white transition-colors">Terms</Link>

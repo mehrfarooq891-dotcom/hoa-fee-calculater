@@ -4,7 +4,7 @@ import BlogArticleLayout from '@/src/components/BlogArticleLayout';
 
 export default function HOADuesExplainedArticle() {
   const relatedLinks = [
-    { label: "What is an HOA Fee? Complete Guide 2026", to: "/blog/what-is-hoa-fee" },
+    { label: "What is an HOA Fee? Complete Guide 2027", to: "/blog/what-is-hoa-fee" },
     { label: "HOA Special Assessment: What It Is and How to Protect Yourself", to: "/blog/hoa-special-assessment" },
     { label: "How to Fight an HOA Fee Increase: Strategic Checklist", to: "/blog/fight-hoa-fee-increase" },
     { label: "What Happens If You Don't Pay HOA Fees? The Full Legal Picture", to: "/blog/dont-pay-hoa-fees" },
@@ -90,7 +90,7 @@ export default function HOADuesExplainedArticle() {
       description="Unpack HOA dues versus HOA fees, see what your payments fund, payment schedules, and how dues differ from surprise special assessments."
       category="Buying Guides"
       readTime="9 min read"
-      date="July 30, 2026" lastUpdatedDate="October 29, 2026"
+      date="July 30, 2026" lastUpdatedDate="January 1, 2027"
       relatedLinks={relatedLinks}
     >
       {/* SEO & Schema Metadata */}

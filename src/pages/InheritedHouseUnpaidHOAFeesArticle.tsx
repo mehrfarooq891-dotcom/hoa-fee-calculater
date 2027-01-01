@@ -54,7 +54,7 @@ export default function InheritedHouseUnpaidHOAFeesArticle() {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
     "headline": "Inherited House Unpaid HOA Fees: Who Pays & Lien Risks",
-    "description": "Inherited a house with unpaid HOA fees? Learn if heirs or the estate owe delinquent dues, how probate delays liens, and how to sell or settle in 2026.",
+    "description": "Inherited a house with unpaid HOA fees? Learn if heirs or the estate owe delinquent dues, how probate delays liens, and how to sell or settle in 2027.",
     "image": "https://www.hoafeecalculator.com/og-image.jpg",
     "datePublished": "2026-08-30T00:00:00Z",
     "dateModified": "2026-08-30T00:00:00Z",
@@ -93,7 +93,7 @@ export default function InheritedHouseUnpaidHOAFeesArticle() {
   return (
     <BlogArticleLayout
       title="Inherited House Unpaid HOA Fees: Who Pays & Lien Risks"
-      description="Inherited a house with unpaid HOA fees? Learn if heirs or the estate owe delinquent dues, how probate delays liens, and how to sell or settle in 2026."
+      description="Inherited a house with unpaid HOA fees? Learn if heirs or the estate owe delinquent dues, how probate delays liens, and how to sell or settle in 2027."
       canonical="/blog/inherited-house-unpaid-hoa-fees"
       date="August 30, 2026"
       readTime="11 min read"

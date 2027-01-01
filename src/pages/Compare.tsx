@@ -98,7 +98,7 @@ const comparePageSchema = [
           <div className="text-center mb-16">
             <h1 className="text-5xl font-serif font-bold text-primary mb-6">HOA Fee Comparison Matrix</h1>
             <p className="text-xl text-primary opacity-70 max-w-2xl mx-auto">
-              Not all housing associations are created equal. See how fees vary across different property types in 2026.
+              Not all housing associations are created equal. See how fees vary across different property types in 2027.
             </p>
           </div>
 
@@ -312,7 +312,7 @@ const comparePageSchema = [
       <footer className="bg-primary py-20 px-6 text-white/75">
         <div className="max-w-7xl mx-auto flex flex-col items-center gap-4 text-center">
           <SocialIcons />
-          <p>© 2026 HOAFeeCalculator.com — Empowering US Homebuyers.</p>
+          <p>© 2027 HOAFeeCalculator.com — Empowering US Homebuyers.</p>
         </div>
       </footer>
     </div>

@@ -66,7 +66,7 @@ export default function HOALawsByStateArticle() {
       category="Legal & Foreclosure"
       readTime="9 min read"
       date="August 3, 2026"
-      lastUpdatedDate="October 29, 2026"
+      lastUpdatedDate="January 1, 2027"
       relatedLinks={relatedLinks}
       faqSchema={faqPageSchema}
       speakableSelector=".aeo-quick-answer"

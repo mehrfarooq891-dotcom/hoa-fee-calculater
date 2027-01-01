@@ -309,7 +309,7 @@ export default function CityTemplate() {
           {/* Heading Section */}
           <header className="mb-12">
             <h1 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 leading-tight">
-              {displayCity}, {displayState} HOA Fee Calculator 2026
+              {displayCity}, {displayState} HOA Fee Calculator 2027
             </h1>
             <p className="text-lg md:text-xl text-primary/85 leading-relaxed font-sans font-medium">
               {intro}
@@ -416,7 +416,7 @@ export default function CityTemplate() {
               <p className="text-primary/70 leading-relaxed">
                 {CITY_FEE_DRIVERS[cityName]}
               </p>
-              <p className="text-xs text-primary/50 mt-4">Last updated: October 29, 2026.</p>
+              <p className="text-xs text-primary/50 mt-4">Last updated: January 1, 2027.</p>
             </section>
           )}
           {/* How Much Are HOA Fees - Comparison Table Section */}
@@ -702,7 +702,7 @@ export default function CityTemplate() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto pt-12 mt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] uppercase tracking-widest font-bold">
-           <span>&copy; 2026 HOAFeeCalculator.com. All Rights Reserved.</span>
+           <span>&copy; 2027 HOAFeeCalculator.com. All Rights Reserved.</span>
            <div className="flex gap-8">
               <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy</Link>
               <Link to="/terms-of-service" className="hover:text-white transition-colors">Terms</Link>

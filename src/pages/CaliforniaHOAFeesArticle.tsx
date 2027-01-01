@@ -544,7 +544,7 @@ export default function CaliforniaHOAFeesArticle() {
               </span>
             </Link>
           </div>
-          <p className="text-sm">© 2026 HOAFeeCalculator.com — Free HOA Cost Data for All 50 States.</p>
+          <p className="text-sm">© 2027 HOAFeeCalculator.com — Free HOA Cost Data for All 50 States.</p>
         </div>
       </footer>
     </div>

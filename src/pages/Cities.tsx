@@ -531,7 +531,7 @@ export default function Cities() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto mt-12 pt-8 border-t border-primary/10 text-center text-xs opacity-60">
-          <p>© 2026 HOAFeeCalculator.com. All rights reserved. Estimates are for educational purposes only.</p>
+          <p>© 2027 HOAFeeCalculator.com. All rights reserved. Estimates are for educational purposes only.</p>
         </div>
       </footer>
     </div>

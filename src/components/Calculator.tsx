@@ -393,7 +393,7 @@ export default function Calculator() {
 
             <div className="card border-none shadow-xl p-0 overflow-hidden">
               <div className="px-8 py-6 border-b border-border">
-                <h3 className="text-xl font-bold italic">Year-by-Year Breakdown</h3>
+                <h3 className="text-xl font-bold italic">Year-by-Year Breakdown ({inputs.yearsOfOwnership} years)</h3>
               </div>
               <div className={cn(
                 "overflow-x-auto relative transition-all duration-500",
@@ -418,7 +418,7 @@ export default function Calculator() {
                     ))}
 
                     {/* Years 11-30 are shown either blurred (locked) or clear (unlocked) */}
-                    {outputs.yearlyData.slice(10, 30).map((d) => (
+                    {outputs.yearlyData.slice(10).map((d) => (
                       <tr 
                         key={d.year} 
                         className={cn(

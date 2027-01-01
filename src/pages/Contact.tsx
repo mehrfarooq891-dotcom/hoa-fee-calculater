@@ -70,7 +70,7 @@ export default function Contact() {
             </span>
           </Link>
           <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
-            <span className="text-xs uppercase tracking-widest text-white/60 font-bold">&copy; 2026 HOAFeeCalculator.com</span>
+            <span className="text-xs uppercase tracking-widest text-white/60 font-bold">&copy; 2027 HOAFeeCalculator.com</span>
             <SocialIcons />
           </div>
         </div>

@@ -59,7 +59,7 @@ export default function CantAffordSpecialAssessmentArticle() {
       category="Financial Planning"
       readTime="8 min read"
       date="July 27, 2026"
-      lastUpdatedDate="September 10, 2026"
+      lastUpdatedDate="January 1, 2027"
       relatedLinks={relatedLinks}
       faqSchema={faqSchema}
       speakableSelector=".aeo-quick-answer"

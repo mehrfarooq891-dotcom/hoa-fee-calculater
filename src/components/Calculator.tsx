@@ -23,7 +23,7 @@ function computeOutputs(inputs: CalculatorInputs): CalculatorOutputs {
   let currentMonthly = monthlyHOA;
   const yearlyData = [];
   let totalAtOwnership = 0;
-  const totalYearsToCalculate = Math.max(30, yearsOfOwnership);
+  const totalYearsToCalculate = Math.min(50, Math.max(1, yearsOfOwnership || 1));
 
   for (let i = 1; i <= totalYearsToCalculate; i++) {
     const annualCost = currentMonthly * 12;
@@ -62,12 +62,7 @@ export default function Calculator() {
 
   const [hasCalculated, setHasCalculated] = useState(false);
   const [email, setEmail] = useState('');
-  const [isUnlocked, setIsUnlocked] = useState(() => {
-    if (typeof window !== 'undefined') {
-      return localStorage.getItem('hoa_30yr_unlocked') === 'true';
-    }
-    return false;
-  });
+  const [isUnlocked, setIsUnlocked] = useState(true);
   const [emailError, setEmailError] = useState('');
 
   const handleUnlock = (e: React.FormEvent) => {
@@ -144,9 +139,9 @@ export default function Calculator() {
     let currentMonthly = monthlyHOA;
     const yearlyData = [];
 
-    // Always calculate at least 30 years for the breakdown table, but use yearsOfOwnership for the summary
+    // Breakdown follows the selected ownership period.
     let totalAtOwnership = 0;
-    const totalYearsToCalculate = Math.max(30, yearsOfOwnership);
+    const totalYearsToCalculate = Math.min(50, Math.max(1, yearsOfOwnership || 1));
 
     for (let i = 1; i <= totalYearsToCalculate; i++) {
       const annualCost = currentMonthly * 12;
